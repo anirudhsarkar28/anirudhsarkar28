@@ -432,3 +432,164 @@ a { color: inherit; text-decoration: none; }
         height: 35px;
     }
 }
+
+/* ===== CERTIFICATIONS SECTION ===== */
+
+.certifications-section {
+    margin-top: 24px;
+}
+
+.certifications-section .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 17px;
+}
+
+.section-eyebrow {
+    display: block;
+    color: #00ff41;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    margin-bottom: 8px;
+}
+
+.cert-count {
+    color: #777;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding-bottom: 5px;
+}
+
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.certification-card {
+    padding: 21px 22px;
+    min-height: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: border-color .2s ease, transform .2s ease;
+}
+
+.certification-card:hover {
+    border-color: rgba(0, 255, 65, .45);
+    transform: translateY(-3px);
+}
+
+.cert-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.cert-number {
+    color: #00ff41;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.cert-date {
+    color: #777;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 4px;
+    padding: 5px 8px;
+}
+
+.certification-card h3 {
+    color: #e5e5e5;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin: 0 0 7px;
+}
+
+.certification-card p {
+    color: #858585;
+    font-size: 11px;
+    line-height: 1.5;
+    margin: 0 0 14px;
+}
+
+.cert-verify {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #b6ff9a;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    text-decoration: none;
+    margin-top: auto;
+    transition: color .2s ease;
+}
+
+.cert-verify span {
+    font-size: 14px;
+}
+
+.cert-verify:hover {
+    color: #00ff41;
+}
+
+.cert-status {
+    display: inline-block;
+    color: #777;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-top: auto;
+}
+
+/* Tablet */
+@media (max-width: 700px) {
+    .certifications-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .certification-card {
+        padding: 17px;
+        min-height: 165px;
+    }
+
+    .certification-card h3 {
+        font-size: 12px;
+    }
+
+    .certification-card p {
+        font-size: 10px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certification-card {
+        min-height: 145px;
+        padding: 19px;
+    }
+
+    .certifications-section .section-heading {
+        align-items: flex-end;
+    }
+
+    .cert-count {
+        font-size: 9px;
+    }
+}

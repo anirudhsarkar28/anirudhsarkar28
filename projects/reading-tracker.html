@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="ReadStreak — a personal library management and reading analytics application built with Python, Streamlit and MySQL.">
+    <title>ReadStreak — Project | Anirudh Sarkar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+
+    <style>
+        .project-detail {
+            width: min(100% - 80px, 1000px);
+            margin: 0 auto 70px;
+        }
+
+        .project-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #999;
+            font-size: 12px;
+            margin: 0 0 28px;
+            transition: color .2s;
+        }
+
+        .project-back:hover { color: #00ff41; }
+
+        .detail-hero {
+            padding: 48px;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .detail-eyebrow {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+            letter-spacing: 2px;
+            margin-bottom: 17px;
+        }
+
+        .detail-hero h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            line-height: 1;
+            letter-spacing: -3px;
+            margin: 0;
+        }
+
+        .detail-hero h1 span { color: #00ff41; }
+
+        .detail-hero p {
+            color: #999;
+            max-width: 620px;
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 20px 0 0;
+        }
+
+        .detail-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 25px;
+        }
+
+        .detail-tags span {
+            color: #b6ff9a;
+            background: #1b2a18;
+            border: 1px solid #315b29;
+            border-radius: 5px;
+            padding: 7px 11px;
+            font: 10px "DM Mono", monospace;
+        }
+
+        .detail-section { margin-top: 18px; }
+
+        .detail-section h2 {
+            font-size: 23px;
+            letter-spacing: -.7px;
+            margin: 0 0 15px;
+        }
+
+        .detail-card { padding: 28px; }
+
+        .detail-card p {
+            color: #999;
+            font-size: 14px;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .feature-card { padding: 23px; }
+
+        .feature-number {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .feature-card h3 {
+            font-size: 16px;
+            margin: 13px 0 8px;
+        }
+
+        .feature-card p {
+            color: #929292;
+            font-size: 12px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .architecture {
+            display: grid;
+            gap: 9px;
+        }
+
+        .architecture-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 15px 17px;
+            background: #111;
+            border: 1px solid #252525;
+            border-radius: 9px;
+        }
+
+        .architecture-step span {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .architecture-step strong {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .architecture-arrow {
+            color: #555;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .stack-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .stack-list span {
+            padding: 9px 13px;
+            background: #202020;
+            border: 1px solid #303030;
+            border-radius: 6px;
+            color: #c8c8c8;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .detail-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-top: 25px;
+            padding: 20px 5px;
+            border-top: 1px solid #242424;
+            color: #777;
+            font-size: 11px;
+        }
+
+        @media (max-width: 700px) {
+            .project-detail {
+                width: min(100% - 28px, 600px);
+            }
+
+            .detail-hero {
+                padding: 27px 22px;
+                min-height: 260px;
+            }
+
+            .detail-hero h1 {
+                font-size: clamp(38px, 10vw, 52px);
+            }
+
+            .detail-hero p { font-size: 12px; }
+            .detail-section h2 { font-size: 19px; }
+            .detail-card { padding: 20px; }
+            .detail-grid { grid-template-columns: 1fr; }
+            .feature-card { padding: 19px; }
+
+            .detail-footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="project-detail">
+
+        <a class="project-back" href="../index.html#work">
+            ← Back to Selected Work
+        </a>
+
+        <!-- PROJECT INTRO -->
+        <section class="panel detail-hero">
+            <span class="detail-eyebrow">PROJECT / PERSONAL PRODUCTIVITY</span>
+
+            <h1>Read<span>Streak.</span></h1>
+
+            <p>
+                A personal library management application designed to make
+                reading more organized and measurable. Track your books,
+                monitor reading progress, rate your reads, and explore your
+                reading habits through interactive analytics.
+            </p>
+
+            <div class="detail-tags">
+                <span>Python</span>
+                <span>Streamlit</span>
+                <span>MySQL</span>
+                <span>Pandas</span>
+                <span>Plotly</span>
+                <span>OOP</span>
+            </div>
+        </section>
+
+        <!-- OVERVIEW -->
+        <section class="detail-section">
+            <h2>01 / Overview</h2>
+
+            <div class="panel detail-card">
+                <p>
+                    ReadStreak brings personal book tracking and reading
+                    analytics into one application. Instead of maintaining
+                    scattered records, users can manage their library,
+                    record reading progress, assign ratings, and retrieve
+                    books through search, filtering, and sorting.
+
+                    <br><br>
+
+                    The application combines a Python-based architecture
+                    with MySQL for persistent data management and an
+                    interactive analytics dashboard powered by Pandas
+                    and Plotly.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="detail-section">
+            <h2>02 / Core Features</h2>
+
+            <div class="detail-grid">
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 01</span>
+                    <h3>Library Management</h3>
+                    <p>
+                        MySQL-backed CRUD operations to create, view,
+                        update, and manage personal book records.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 02</span>
+                    <h3>Reading Progress</h3>
+                    <p>
+                        Track reading progress and maintain an organized
+                        record of books being read.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 03</span>
+                    <h3>Ratings & Discovery</h3>
+                    <p>
+                        Rate books and use search, filtering, and sorting
+                        to navigate the personal library.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 04</span>
+                    <h3>Reading Analytics</h3>
+                    <p>
+                        Explore reading KPIs, genre insights, and
+                        interactive data visualizations using Pandas
+                        and Plotly.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- TECHNICAL IMPLEMENTATION -->
+        <section class="detail-section">
+            <h2>03 / Technical Implementation</h2>
+
+            <div class="panel detail-card">
+                <p>
+                    The application follows a modular Python architecture,
+                    separating application logic from persistent data
+                    management and the user interface.
+
+                    MySQL handles structured book records and CRUD
+                    operations. Streamlit provides the interactive
+                    application interface, while Pandas processes reading
+                    data and Plotly renders analytical visualizations.
+                    Object-oriented programming helps organize the
+                    application's components and responsibilities.
+                </p>
+            </div>
+        </section>
+
+        <!-- WORKFLOW -->
+        <section class="detail-section">
+            <h2>04 / Application Workflow</h2>
+
+            <div class="panel detail-card">
+                <div class="architecture">
+                    <div class="architecture-step">
+                        <span>01</span>
+                        <strong>User Interaction — Streamlit Interface</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>02</span>
+                        <strong>Application Logic — Python & OOP</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>03</span>
+                        <strong>Data Persistence — MySQL CRUD Operations</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>04</span>
+                        <strong>Data Processing — Pandas</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>05</span>
+                        <strong>Analytics & Visualizations — Plotly</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY STACK -->
+        <section class="detail-section">
+            <h2>05 / Technology Stack</h2>
+
+            <div class="panel detail-card">
+                <div class="stack-list">
+                    <span>Python</span>
+                    <span>Streamlit</span>
+                    <span>MySQL</span>
+                    <span>Pandas</span>
+                    <span>Plotly</span>
+                    <span>Object-Oriented Programming</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="detail-footer">
+            <a href="../index.html#work">← Back to portfolio</a>
+            <span>Designed & Developed by Anirudh Sarkar</span>
+        </footer>
+
+    </main>
+</body>
+</html>

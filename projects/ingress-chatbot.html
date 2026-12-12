@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Ingress Chatbot — a Gemma 3-powered conversational assistant for groundwater-related queries.">
+    <title>Ingress Chatbot — Project | Anirudh Sarkar</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
+
+    <style>
+        .project-detail {
+            width: min(100% - 80px, 1000px);
+            margin: 0 auto 70px;
+        }
+
+        .project-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #999;
+            font-size: 12px;
+            margin: 0 0 28px;
+            transition: color .2s;
+        }
+
+        .project-back:hover { color: #00ff41; }
+
+        .detail-hero {
+            padding: 48px;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .detail-eyebrow {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+            letter-spacing: 2px;
+            margin-bottom: 17px;
+        }
+
+        .detail-hero h1 {
+            font-size: clamp(42px, 7vw, 68px);
+            line-height: 1;
+            letter-spacing: -3px;
+            margin: 0;
+        }
+
+        .detail-hero h1 span { color: #00ff41; }
+
+        .detail-hero p {
+            color: #999;
+            max-width: 650px;
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 20px 0 0;
+        }
+
+        .detail-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 25px;
+        }
+
+        .detail-tags span {
+            color: #b6ff9a;
+            background: #1b2a18;
+            border: 1px solid #315b29;
+            border-radius: 5px;
+            padding: 7px 11px;
+            font: 10px "DM Mono", monospace;
+        }
+
+        .detail-section { margin-top: 18px; }
+
+        .detail-section h2 {
+            font-size: 23px;
+            letter-spacing: -.7px;
+            margin: 0 0 15px;
+        }
+
+        .detail-card { padding: 28px; }
+
+        .detail-card p {
+            color: #999;
+            font-size: 14px;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .feature-card { padding: 23px; }
+
+        .feature-number {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .feature-card h3 {
+            font-size: 16px;
+            margin: 13px 0 8px;
+        }
+
+        .feature-card p {
+            color: #929292;
+            font-size: 12px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .architecture {
+            display: grid;
+            gap: 9px;
+        }
+
+        .architecture-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 15px 17px;
+            background: #111;
+            border: 1px solid #252525;
+            border-radius: 9px;
+        }
+
+        .architecture-step span {
+            color: #00ff41;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .architecture-step strong {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .architecture-arrow {
+            color: #555;
+            text-align: center;
+            font-size: 15px;
+        }
+
+        .stack-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+        }
+
+        .stack-list span {
+            padding: 9px 13px;
+            background: #202020;
+            border: 1px solid #303030;
+            border-radius: 6px;
+            color: #c8c8c8;
+            font: 11px "DM Mono", monospace;
+        }
+
+        .detail-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            margin-top: 25px;
+            padding: 20px 5px;
+            border-top: 1px solid #242424;
+            color: #777;
+            font-size: 11px;
+        }
+
+        @media (max-width: 700px) {
+            .project-detail {
+                width: min(100% - 28px, 600px);
+            }
+
+            .detail-hero {
+                padding: 27px 22px;
+                min-height: 260px;
+            }
+
+            .detail-hero h1 {
+                font-size: clamp(38px, 10vw, 52px);
+            }
+
+            .detail-hero p { font-size: 12px; }
+            .detail-section h2 { font-size: 19px; }
+            .detail-card { padding: 20px; }
+            .detail-grid { grid-template-columns: 1fr; }
+            .feature-card { padding: 19px; }
+
+            .detail-footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="project-detail">
+
+        <a class="project-back" href="../index.html#work">
+            ← Back to Selected Work
+        </a>
+
+        <!-- PROJECT INTRO -->
+        <section class="panel detail-hero">
+            <span class="detail-eyebrow">PROJECT / CONVERSATIONAL AI</span>
+
+            <h1>Ingress<span>Chatbot.</span></h1>
+
+            <p>
+                A Gemma 3-powered conversational assistant designed to
+                make groundwater-related information accessible through
+                natural language interactions. Built with context-aware
+                conversation management and an extensible architecture
+                for future integration with external groundwater data sources.
+            </p>
+
+            <div class="detail-tags">
+                <span>Python</span>
+                <span>Gemma 3</span>
+                <span>LM Studio</span>
+                <span>Prompt Engineering</span>
+                <span>Conversational AI</span>
+            </div>
+        </section>
+
+        <!-- OVERVIEW -->
+        <section class="detail-section">
+            <h2>01 / Overview</h2>
+
+            <div class="panel detail-card">
+                <p>
+                    Ingress Chatbot explores the application of large
+                    language models to groundwater-related information
+                    retrieval through natural language conversations.
+                    It provides users with a conversational interface
+                    for asking domain-specific questions and receiving
+                    AI-generated responses.
+
+                    <br><br>
+
+                    The application integrates Google's Gemma 3 model
+                    through LM Studio, with Python managing the
+                    application logic and model interaction. Prompt
+                    engineering and context-aware conversation handling
+                    support more coherent multi-turn interactions.
+                    Its architecture also provides a foundation for
+                    future integration with external groundwater datasets
+                    and APIs.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="detail-section">
+            <h2>02 / Core Features</h2>
+
+            <div class="detail-grid">
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 01</span>
+                    <h3>Natural Language Interaction</h3>
+                    <p>
+                        Enables users to ask groundwater-related
+                        questions conversationally without requiring
+                        predefined commands or rigid query formats.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 02</span>
+                    <h3>Gemma 3 Integration</h3>
+                    <p>
+                        Integrates Google's Gemma 3 language model
+                        through LM Studio to generate AI-powered
+                        responses to user queries.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 03</span>
+                    <h3>Context-Aware Conversations</h3>
+                    <p>
+                        Maintains conversational context to support
+                        follow-up questions and continuity across
+                        multi-turn interactions.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 04</span>
+                    <h3>Domain-Focused Prompt Engineering</h3>
+                    <p>
+                        Uses structured prompts to guide model
+                        responses toward groundwater-related topics
+                        and improve their relevance to the application.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 05</span>
+                    <h3>Python-Based Application Logic</h3>
+                    <p>
+                        Uses Python to coordinate user interactions,
+                        model requests, response handling, and
+                        conversation context management.
+                    </p>
+                </article>
+
+                <article class="panel feature-card">
+                    <span class="feature-number">FEATURE 06</span>
+                    <h3>Extensible Architecture</h3>
+                    <p>
+                        Establishes a foundation for future integration
+                        with external groundwater datasets, information
+                        sources, and APIs.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- TECHNICAL IMPLEMENTATION -->
+        <section class="detail-section">
+            <h2>03 / Technical Implementation</h2>
+
+            <div class="panel detail-card">
+                <p>
+                    The application uses a Python-based architecture
+                    to connect the conversational interface with
+                    Google's Gemma 3 language model through LM Studio.
+
+                    User messages are processed by the application
+                    and combined with conversational context and
+                    structured prompts before being sent to the model.
+                    This helps maintain continuity across interactions
+                    and keeps responses aligned with the application's
+                    groundwater-focused use case.
+
+                    <br><br>
+
+                    LM Studio provides the local model-serving
+                    environment, while Python manages the interaction
+                    workflow, request handling, and conversation state.
+                    The modular design also allows additional data
+                    sources and external APIs to be incorporated
+                    as future extensions.
+                </p>
+            </div>
+        </section>
+
+        <!-- WORKFLOW -->
+        <section class="detail-section">
+            <h2>04 / System Workflow</h2>
+
+            <div class="panel detail-card">
+                <div class="architecture">
+
+                    <div class="architecture-step">
+                        <span>01</span>
+                        <strong>User Query</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>02</span>
+                        <strong>Python Application</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>03</span>
+                        <strong>Conversation Context & Prompt Construction</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>04</span>
+                        <strong>LLM Processing — Gemma 3 via LM Studio</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>05</span>
+                        <strong>AI-Generated Groundwater Response</strong>
+                    </div>
+
+                    <div class="architecture-arrow">↓</div>
+
+                    <div class="architecture-step">
+                        <span>06</span>
+                        <strong>Context-Aware Conversation</strong>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNOLOGY STACK -->
+        <section class="detail-section">
+            <h2>05 / Technology Stack</h2>
+
+            <div class="panel detail-card">
+                <div class="stack-list">
+                    <span>Python</span>
+                    <span>Google Gemma 3</span>
+                    <span>LM Studio</span>
+                    <span>Prompt Engineering</span>
+                    <span>Large Language Models</span>
+                    <span>Conversation Context Management</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="detail-footer">
+            <a href="../index.html#work">← Back to portfolio</a>
+            <span>Designed & Developed by Anirudh Sarkar</span>
+        </footer>
+
+    </main>
+</body>
+</html>

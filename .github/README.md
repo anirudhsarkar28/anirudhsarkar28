@@ -100,8 +100,6 @@ Explore the implementations and additional technical details on my **[portfolio]
 - Large Language Models & Foundation Models
 - Generative AI and AI-powered Applications
 - Data Analytics & Data Engineering
-- Geospatial Computing
-- Applied Research & Intelligent Systems
 
 ---
 

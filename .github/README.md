@@ -1,155 +1,127 @@
-# Anirudh Sarkar — Developer Portfolio
+# Anirudh Sarkar
 
-A personal developer portfolio showcasing my work across **Software Engineering, Artificial Intelligence & Machine Learning, and Data Analytics**.
+### Computer Science Engineer | Software Development | AI & Machine Learning | Data Analytics
 
-Designed with a dark cyber-inspired aesthetic, neon-green accents, and a modular Bento Grid layout, the portfolio brings together my technical experience, projects, skills, certifications, and professional links in one place.
+I'm a Computer Science Engineering student at **MIT Art, Design and Technology University, Pune**, interested in building practical software systems, AI-powered applications, and data-driven solutions.
 
-**Live Website:** [anirudhsarkar28.netlify.app](https://anirudhsarkar28.netlify.app/)
+I enjoy working across the development lifecycle — from understanding problems and designing backend architectures to implementing machine learning pipelines and building user-facing applications.
 
----
+- Currently exploring **AI/ML, LLMs, foundation models, and backend engineering**.
+- Interested in **software engineering, applied AI, data engineering, and intelligent systems**.
+- Experience developing enterprise applications, geospatial processing pipelines, and AI-powered applications.
+- Always learning, experimenting, and building.
 
-## Design Inspiration
-
-The visual direction of this portfolio is inspired by:
-
-**[Neon Terminal — Cyber-Bento Portfolio for Backend Engineers](https://dribbble.com/shots/27142376-Neon-Terminal-Cyber-Bento-Portfolio-for-Backend-Engineers)** by **Ngoc Quynh Pham** on Dribbble.
-
-The original concept features a cyber-terminal aesthetic, modular Bento Grid composition, dark surfaces, and neon-green highlights. I used this design as a visual reference and independently implemented and customized the website to reflect my own identity, technical background, projects, and professional interests.
-
----
-
-## Features
-
-- **Cyber-Bento Interface:** Dark-themed modular layout with neon-green accents, subtle borders, and interactive hover effects.
-- **Responsive Design:** Layout adapts to desktop, tablet, and mobile screens.
-- **Personal Introduction:** Profile image, professional summary, and areas of technical interest.
-- **Technical Stack:** Overview of programming languages, frameworks, databases, and development tools.
-- **Experience & Contributions:** Dedicated sections for professional experience, technical projects, and student club contributions.
-- **Project Showcase:** Individual project pages with detailed descriptions, implementation details, architecture, and technology stacks.
-- **Certifications:** Compact section highlighting completed professional courses and certifications.
-- **Resume Integration:** Direct access to my resume.
-- **Contact & Social Links:** Quick access to professional and personal platforms.
-- **Social Media Previews:** Open Graph and Twitter metadata for link previews when sharing the website.
+🌐 **Portfolio:** [anirudhsarkar28.netlify.app](https://anirudhsarkar28.netlify.app/)
 
 ---
 
 ## Tech Stack
 
-| Category | Technologies |
-|---|---|
-| Structure | HTML5 |
-| Styling | CSS3 |
-| Interactivity | Vanilla JavaScript |
-| Typography | DM Sans, DM Mono |
-| Deployment | Netlify |
-| Version Control | Git, GitHub |
+**Languages**
 
-The website is built using vanilla HTML, CSS, and JavaScript, without a frontend framework or build system.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
+**Backend & Databases**
 
-## Project Structure
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=for-the-badge&logo=postgresql&logoColor=white)
 
-```text
-portfolio/
-│
-├── index.html
-├── styles.css
-├── script.js
-├── favicon.svg
-├── README.md
-│
-├── images/
-│   ├── image_7b9cd87.jpg
-│   └── ...
-│
-└── projects/
-    ├── reading-tracker.html
-    ├── meeting-intelligence.html
-    ├── ingress-chatbot.html
-    └── cosmiclassifiers.html
-```
+**AI, Machine Learning & Data Science**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-6A5ACD?style=for-the-badge)
+
+**Tools & Platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![LM Studio](https://img.shields.io/badge/LM_Studio-333333?style=for-the-badge)
 
 ---
 
-## Featured Projects
+## Experience & Technical Contributions
 
-The portfolio includes dedicated pages for selected projects:
+### Java Development Intern — Mecgale Pneumatics
+*June 2025 – July 2025*
+
+- Developed and deployed two enterprise applications: an IT Ticketing & Service Management System and a Visitor Management System.
+- Worked across the complete SDLC, including requirements analysis, database design, full-stack development, and deployment.
+- Built backend functionality using Java, JSP, Servlets, JDBC, and MySQL.
+
+### AI/ML Virtual Intern — EduSkills Foundation (Google)
+*May 2025 – June 2025*
+
+- Integrated Google Cloud Vision API for OCR-driven document processing and information extraction from unstructured data.
+- Developed API-based data processing workflows using JSON.
+- Applied model quantization techniques to reduce model size by 60% while preserving accuracy.
+
+### GIS Backend Developer — KVK Baramati
+*Geospatial Development Project*
+
+- Built a FastAPI-based GIS microservice to process and normalize inconsistent farmland GPS datasets.
+- Implemented coordinate correction, geospatial geometry validation, and farmland area calculation using PostgreSQL/PostGIS and Shapely.
+- Developed REST endpoints serving RFC 7946-compliant GeoJSON and implemented failure reporting for unprocessable records.
+
+### Technical Team Member — Arcade Game Dev Club, MIT ADT
+- Developed two playable 2D games: a Chrome Dino-inspired endless runner and a Snake game.
+- Mentored fellow students and delivered a technical session on game environment development using Godot.
+
+---
+
+## Selected Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| **ReadStreak** | Personal library management and reading analytics application. | Python, Streamlit, MySQL |
-| **MeetingIQ** | AI-powered multilingual meeting transcription, summarization, and action-item extraction. | Python, Faster-Whisper, Gemma 3n, LM Studio |
-| **Ingress Chatbot** | Conversational assistant for groundwater-related queries. | Python, Gemma 3, LM Studio |
-| **CosmiClassifiers** | AI-enabled exoplanet candidate screening using NASA TESS light curves. | Python, FastAPI, XGBoost, Random Forest |
+| **CosmiClassifiers** | AI-enabled exoplanet candidate screening using noisy NASA TESS light curves, transit detection, feature engineering, and tree ensembles. | Python, FastAPI, XGBoost, Random Forest |
+| **MeetingIQ** | AI-powered multilingual meeting assistant for transcription, intelligent summaries, action-item extraction, and PDF reports. | Python, Faster-Whisper, Gemma 3n, LM Studio |
+| **ReadStreak** | Personal reading tracker with library management, reading progress, ratings, and interactive analytics. | Python, Streamlit, MySQL, Pandas, Plotly |
+| **Ingress Chatbot** | Gemma 3-powered conversational assistant for groundwater-related queries. | Python, Gemma 3, LM Studio |
+| **MedGemma 4B Fine-tuning** | Explored parameter-efficient fine-tuning of a medical vision-language model using QLoRA and NIH Chest X-ray data. | PyTorch, MedGemma, Transformers, PEFT |
 
-Each project has an individual page providing additional technical information and implementation details.
-
----
-
-## Run Locally
-
-Since this project uses vanilla HTML, CSS, and JavaScript, no package installation or build process is required.
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/anirudhsarkar28/portfolio.git
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd portfolio
-```
-
-**3. Launch the website**
-
-Open `index.html` directly in your browser, or use the Live Server extension in Visual Studio Code.
+Explore the implementations and additional technical details on my **[portfolio](https://anirudhsarkar28.netlify.app/)**.
 
 ---
 
-## Deployment
+## Areas of Interest
 
-The portfolio is deployed using **Netlify**.
-
-The deployment is connected to the GitHub repository, allowing updates pushed to the configured deployment branch to be published automatically.
-
-**Live Website:** [https://anirudhsarkar28.netlify.app/](https://anirudhsarkar28.netlify.app/)
-
----
-
-## Customization
-
-To adapt this portfolio for another developer:
-
-- Update personal information and professional links in `index.html`.
-- Modify colors, typography, layouts, and responsive styles in `styles.css`.
-- Customize interactive behavior in `script.js`.
-- Replace profile images and other visual assets in the `images/` directory.
-- Update individual project pages inside `projects/`.
-- Replace resume and social media links with the relevant URLs.
+- Backend Development & Software Engineering
+- Artificial Intelligence & Machine Learning
+- Large Language Models & Foundation Models
+- Generative AI and AI-powered Applications
+- Data Analytics & Data Engineering
+- Geospatial Computing
+- Applied Research & Intelligent Systems
 
 ---
 
-## Acknowledgements
+## Certifications
 
-- **Design Inspiration:** [Ngoc Quynh Pham — Neon Terminal on Dribbble](https://dribbble.com/shots/27142376-Neon-Terminal-Cyber-Bento-Portfolio-for-Backend-Engineers)
-- **Fonts:** [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [DM Mono](https://fonts.google.com/specimen/DM+Mono), provided by Google Fonts.
-- **Hosting:** [Netlify](https://www.netlify.com/)
-
----
-
-## Author
-
-**Anirudh Sarkar**
-
-Computer Science Engineering | Software Development | AI & Machine Learning | Data Analytics
-
-- **Portfolio:** [anirudhsarkar28.netlify.app](https://anirudhsarkar28.netlify.app/)
-- **GitHub:** [@anirudhsarkar28](https://github.com/anirudhsarkar28)
-- **LinkedIn:** [Anirudh Sarkar](https://www.linkedin.com/in/anirudhsarkar28)
+- IBM Machine Learning Professional Certificate
+- Microsoft Power BI and Excel certifications
+- Additional certifications in machine learning, data analytics, and software technologies.
 
 ---
 
-*Built with HTML, CSS, JavaScript, and a little neon green.*
+## Let's Connect
+
+I'm interested in connecting with developers, engineers, researchers, and people building interesting things with technology.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-00FF41?style=for-the-badge&logo=googlechrome&logoColor=black)](https://anirudhsarkar28.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anirudhsarkar28)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anirudhsarkar28)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anirudhsarkar28@gmail.com)
+
+---
+
+*Building, learning, and turning ideas into working systems.*

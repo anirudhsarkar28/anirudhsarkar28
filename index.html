@@ -123,7 +123,7 @@
             <span class="project-category">Enterprise IT Operations</span>
         </div>
 
-        <p class="internship-project-summary">
+        <p class="experience-summary">
             Developed an internal IT service management platform,
             conceptually similar to ServiceNow and Jira Service Management,
             to streamline IT support requests, ticket handling, and
@@ -147,7 +147,7 @@
             <span class="project-category">Visitor Administration</span>
         </div>
 
-        <p class="internship-project-summary">
+        <p class="experience-summary">
             Developed a visitor administration application, comparable
             in purpose to platforms such as NoBrokerHood and MyGate,
             to digitize visitor registration and management within
@@ -198,23 +198,46 @@
         spatial data management and area calculation.
     </p>
 
-    <ul>
-        <li>Designed and developed a GIS backend using FastAPI, PostgreSQL/PostGIS, and Shapely to automate the processing and normalization of farmland GPS datasets.</li>
+    <div class="internship-project">
+        <div class="internship-project-heading">
+            <span class="project-index">01 / GIS DEVELOPMENT</span>
+            <h4>Farmland GPS Processing & Validation Pipeline</h4>
+            <span class="project-category">Geospatial Data Engineering</span>
+        </div>
 
-        <li>Engineered coordinate parsing and correction workflows to handle malformed spreadsheet entries, missing decimal points, formatting inconsistencies, degree symbols, and latitude-longitude swaps.</li>
+        <p class="internship-project-summary">
+            Developed a GIS backend microservice using FastAPI,
+            PostgreSQL/PostGIS, and Shapely to automate the correction,
+            validation, and processing of inconsistent farmland GPS
+            datasets into structured geospatial records.
+        </p>
 
-        <li>Implemented geospatial geometry validation and repair workflows to transform inconsistent GPS coordinates into valid farmland boundary polygons.</li>
+        <ul>
+            <li>Designed and developed a GIS backend using FastAPI, PostgreSQL/PostGIS, and Shapely to automate the processing and normalization of farmland GPS datasets.</li>
+            <li>Engineered coordinate parsing and correction workflows to handle malformed spreadsheet entries, missing decimal points, formatting inconsistencies, degree symbols, and latitude-longitude swaps.</li>
+            <li>Implemented geospatial geometry validation and repair workflows to transform inconsistent GPS coordinates into valid farmland boundary polygons.</li>
+            <li>Integrated PostGIS spatial operations to calculate farmland areas and persist validated geographic records.</li>
+            <li>Developed REST API endpoints to serve processed farm boundaries as RFC 7946-compliant GeoJSON.</li>
+            <li>Implemented error tracking and failure reporting to identify unprocessable farm records with specific failure reasons, ensuring no records were silently discarded.</li>
+            <li>Containerized the application using Docker, integrating the FastAPI service with PostgreSQL/PostGIS for deployment.</li>
+        </ul>
+    </div>
 
-        <li>Integrated PostGIS spatial operations to calculate farmland areas and persist validated geographic records.</li>
-
-        <li>Developed REST API endpoints to serve processed farm boundaries as RFC 7946-compliant GeoJSON.</li>
-
-        <li>Implemented error tracking and failure reporting to identify unprocessable farm records with specific failure reasons, ensuring no records were silently discarded.</li>
-
-        <li>Containerized the application using Docker, integrating the FastAPI service with PostgreSQL/PostGIS for deployment.</li>
-    </ul>
+    <div class="internship-tech">
+        <span>TECHNOLOGIES</span>
+        <div class="tags">
+            <span class="tag active">Python</span>
+            <span class="tag active">FastAPI</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">PostGIS</span>
+            <span class="tag">Shapely</span>
+            <span class="tag">GeoJSON</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">Docker</span>
+            <span class="tag">GIS</span>
+        </div>
+    </div>
 </article>
-          
 <article class="panel experience-card">
     <div class="experience-heading">
         <div>
@@ -226,32 +249,57 @@
 
     <p class="experience-summary">
         Rises.io develops AI-powered medical imaging solutions, including
-        Rises ThorDx™, a pulmonary diagnostics platform that analyzes
-        chest X-rays to identify tuberculosis and other pulmonary
-        abnormalities. Its technology supports screening workflows,
-        including deployment in Mobile Medical Units. Contributed to
-        this domain through research and development of a
-        parameter-efficient medical vision-language model fine-tuning
-        pipeline, exploring foundation models for automated chest
-        X-ray analysis and radiological finding classification.
+        Rises ThorDx™, a pulmonary diagnostics platform for chest X-ray
+        analysis, tuberculosis screening, and detection of pulmonary
+        abnormalities. Its solutions support clinical screening workflows,
+        including deployment through Mobile Medical Units. Contributed
+        to this domain by exploring medical vision-language foundation
+        models for automated chest X-ray analysis through parameter-efficient
+        fine-tuning and model evaluation.
     </p>
 
-    <ul>
-        <li>Developed a QLoRA-based fine-tuning pipeline for Google's MedGemma 4B using the NIH Chest X-ray dataset to explore automated radiological finding classification.</li>
+    <div class="internship-project">
+        <div class="internship-project-heading">
+            <span class="project-index">01 / MODEL DEVELOPMENT</span>
+            <h4>MedGemma 4B — Medical Image Analysis</h4>
+            <span class="project-category">Medical AI / Foundation Models</span>
+        </div>
 
-        <li>Implemented multimodal preprocessing, diagnostic class filtering, balanced sampling, and image-text dataset preparation across 15 diagnostic categories.</li>
+        <p class="internship-project-summary">
+            Developed a QLoRA-based fine-tuning pipeline using Google's
+            MedGemma 4B and the NIH Chest X-ray dataset, exploring
+            parameter-efficient adaptation of multimodal foundation
+            models for radiological finding classification.
+        </p>
 
-        <li>Applied 4-bit quantization and QLoRA adapters to fine-tune a 4.31-billion-parameter model, training approximately 11.9 million parameters (0.276% of the total).</li>
+        <ul>
+            <li>Developed a QLoRA-based fine-tuning pipeline for Google's MedGemma 4B using the NIH Chest X-ray dataset across 15 diagnostic categories.</li>
+            <li>Implemented multimodal preprocessing, diagnostic class filtering, balanced sampling, and image-text dataset preparation.</li>
+            <li>Applied 4-bit quantization and QLoRA adapters to fine-tune a 4.31-billion-parameter model, training approximately 11.9 million parameters (0.276% of the total).</li>
+            <li>Developed memory-efficient training workflows using PyTorch, Hugging Face Transformers, and PEFT, enabling fine-tuning on NVIDIA Tesla T4 GPUs with 16 GB VRAM.</li>
+            <li>Configured custom batching, gradient accumulation, and mixed-precision training to accommodate GPU memory constraints.</li>
+            <li>Built an end-to-end training and inference pipeline covering dataset preparation, model loading, fine-tuning, and evaluation.</li>
+            <li>Established an evaluation framework to compare baseline, prompt-engineered, and fine-tuned model approaches using Accuracy, Precision, Recall, and F1 Score.</li>
+        </ul>
+    </div>
 
-        <li>Developed memory-efficient training workflows using PyTorch, Hugging Face Transformers, and PEFT, enabling model fine-tuning on NVIDIA Tesla T4 GPUs with 16 GB VRAM.</li>
-
-        <li>Configured custom batching, gradient accumulation, and mixed-precision training to accommodate GPU memory constraints.</li>
-
-        <li>Built an end-to-end training and inference pipeline covering dataset preparation, model loading, fine-tuning, and evaluation.</li>
-
-        <li>Established an evaluation framework to compare baseline, prompt-engineered, and fine-tuned model approaches using Accuracy, Precision, Recall, and F1 Score.</li>
-    </ul>
+    <div class="internship-tech">
+        <span>TECHNOLOGIES</span>
+        <div class="tags">
+            <span class="tag active">Python</span>
+            <span class="tag active">PyTorch</span>
+            <span class="tag">MedGemma 4B</span>
+            <span class="tag">QLoRA</span>
+            <span class="tag">PEFT</span>
+            <span class="tag">Hugging Face Transformers</span>
+            <span class="tag">NVIDIA Tesla T4</span>
+            <span class="tag">Multimodal AI</span>
+            <span class="tag">Quantization</span>
+            <span class="tag">NIH Chest X-ray Dataset</span>
+        </div>
+    </div>
 </article>
+
           <article class="panel experience-card">
               <div class="experience-heading">
                   <div>

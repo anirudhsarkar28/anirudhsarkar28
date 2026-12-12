@@ -619,3 +619,95 @@ a { color: inherit; text-decoration: none; }
         box-sizing: border-box;
     }
 }
+
+/* ===== INTERNSHIP PROJECT BREAKDOWN ===== */
+
+.internship-project {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #292929;
+}
+
+.internship-project-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    margin-bottom: 12px;
+}
+
+.project-index {
+    color: #00ff41;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.internship-project-heading h4 {
+    color: #e5e5e5;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.project-category {
+    color: #888;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: .7px;
+}
+
+.internship-project-summary {
+    color: #999;
+    font-size: 12px;
+    line-height: 1.75;
+    margin: 0 0 13px;
+}
+
+.internship-project ul {
+    margin-bottom: 0;
+}
+
+.internship-tech {
+    margin-top: 24px;
+    padding-top: 17px;
+    border-top: 1px solid #292929;
+}
+
+.internship-tech > span {
+    display: block;
+    color: #888;
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.internship-tech .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.internship-tech .tag {
+    font-size: 9px;
+}
+
+@media (max-width: 520px) {
+    .internship-project {
+        margin-top: 20px;
+        padding-top: 17px;
+    }
+
+    .internship-project-heading h4 {
+        font-size: 14px;
+    }
+
+    .internship-project-summary {
+        font-size: 11px;
+    }
+
+    .internship-tech {
+        margin-top: 20px;
+    }
+}

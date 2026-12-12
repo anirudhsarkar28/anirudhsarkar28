@@ -177,7 +177,81 @@
         </div>
     </div>
 </article>
+         
+<article class="panel experience-card">
+    <div class="experience-heading">
+        <div>
+            <h3>GIS Backend Developer</h3>
+            <p class="company">Krishi Vigyan Kendra (KVK), Baramati</p>
+        </div>
+        <span class="date-chip">PROJECT</span>
+    </div>
 
+    <p class="experience-summary">
+        Krishi Vigyan Kendra (KVK), Baramati is an ICAR-affiliated
+        agricultural science centre focused on transferring modern
+        agricultural technologies to farmers through research,
+        demonstrations, and training. Contributed to its agricultural
+        technology initiatives by developing a geospatial data
+        processing microservice that converts inconsistent farmland
+        GPS records into validated farm boundaries for reliable
+        spatial data management and area calculation.
+    </p>
+
+    <ul>
+        <li>Designed and developed a GIS backend using FastAPI, PostgreSQL/PostGIS, and Shapely to automate the processing and normalization of farmland GPS datasets.</li>
+
+        <li>Engineered coordinate parsing and correction workflows to handle malformed spreadsheet entries, missing decimal points, formatting inconsistencies, degree symbols, and latitude-longitude swaps.</li>
+
+        <li>Implemented geospatial geometry validation and repair workflows to transform inconsistent GPS coordinates into valid farmland boundary polygons.</li>
+
+        <li>Integrated PostGIS spatial operations to calculate farmland areas and persist validated geographic records.</li>
+
+        <li>Developed REST API endpoints to serve processed farm boundaries as RFC 7946-compliant GeoJSON.</li>
+
+        <li>Implemented error tracking and failure reporting to identify unprocessable farm records with specific failure reasons, ensuring no records were silently discarded.</li>
+
+        <li>Containerized the application using Docker, integrating the FastAPI service with PostgreSQL/PostGIS for deployment.</li>
+    </ul>
+</article>
+          
+<article class="panel experience-card">
+    <div class="experience-heading">
+        <div>
+            <h3>AI/ML Engineer</h3>
+            <p class="company">Rises.io</p>
+        </div>
+        <span class="date-chip">PROJECT</span>
+    </div>
+
+    <p class="experience-summary">
+        Rises.io develops AI-powered medical imaging solutions, including
+        Rises ThorDx™, a pulmonary diagnostics platform that analyzes
+        chest X-rays to identify tuberculosis and other pulmonary
+        abnormalities. Its technology supports screening workflows,
+        including deployment in Mobile Medical Units. Contributed to
+        this domain through research and development of a
+        parameter-efficient medical vision-language model fine-tuning
+        pipeline, exploring foundation models for automated chest
+        X-ray analysis and radiological finding classification.
+    </p>
+
+    <ul>
+        <li>Developed a QLoRA-based fine-tuning pipeline for Google's MedGemma 4B using the NIH Chest X-ray dataset to explore automated radiological finding classification.</li>
+
+        <li>Implemented multimodal preprocessing, diagnostic class filtering, balanced sampling, and image-text dataset preparation across 15 diagnostic categories.</li>
+
+        <li>Applied 4-bit quantization and QLoRA adapters to fine-tune a 4.31-billion-parameter model, training approximately 11.9 million parameters (0.276% of the total).</li>
+
+        <li>Developed memory-efficient training workflows using PyTorch, Hugging Face Transformers, and PEFT, enabling model fine-tuning on NVIDIA Tesla T4 GPUs with 16 GB VRAM.</li>
+
+        <li>Configured custom batching, gradient accumulation, and mixed-precision training to accommodate GPU memory constraints.</li>
+
+        <li>Built an end-to-end training and inference pipeline covering dataset preparation, model loading, fine-tuning, and evaluation.</li>
+
+        <li>Established an evaluation framework to compare baseline, prompt-engineered, and fine-tuned model approaches using Accuracy, Precision, Recall, and F1 Score.</li>
+    </ul>
+</article>
           <article class="panel experience-card">
               <div class="experience-heading">
                   <div>
@@ -199,56 +273,6 @@
                   <li>Developed API-based data processing workflows using JSON for structured data exchange and processing.</li>
 
                   <li>Applied model quantization techniques to reduce model size by 60% while preserving accuracy.</li>
-              </ul>
-          </article>
-
-          <article class="panel experience-card">
-              <div class="experience-heading">
-                  <div>
-                      <h3>GIS Backend Developer</h3>
-                      <p class="company">KVK Baramati</p>
-                  </div>
-                  <span class="date-chip">PROJECT</span>
-              </div>
-              <p class="experience-summary">
-                  Built a geospatial data processing microservice to transform
-                  inconsistent farmland GPS coordinates into validated,
-                  structured farm boundaries using automated geometry repair
-                  and spatial database operations.
-              </p>
-              <ul>
-                  <li>Developed a GIS microservice using FastAPI, PostgreSQL/PostGIS, and Shapely to automate the repair and normalization of farmland GPS datasets.</li>
-                  <li>Implemented coordinate parsing and normalization to handle malformed GPS entries, stray spaces, missing decimal points, degree symbols, and latitude-longitude swaps.</li>
-                  <li>Engineered geometry validation and healing workflows to repair invalid polygons and generate valid farmland boundary geometries.</li>
-                  <li>Integrated PostGIS spatial operations to calculate farm areas and store validated geographic data.</li>
-                  <li>Served processed farm boundaries as RFC 7946-compliant GeoJSON through REST APIs.</li>
-                  <li>Implemented failure tracking to identify and report farms that could not be repaired, including the corresponding failure reasons.</li>
-                  <li>Containerized and deployed the processing pipeline using Docker and PostgreSQL.</li>
-              </ul>
-          </article>
-          <article class="panel experience-card">
-              <div class="experience-heading">
-                  <div>
-                      <h3>AI/ML Engineer</h3>
-                      <p class="company">Rises.io</p>
-                  </div>
-                  <span class="date-chip">PROJECT</span>
-              </div>
-
-              <p class="experience-summary">
-                  Explored the adaptation of large multimodal foundation models
-                  for medical image analysis by fine-tuning MedGemma 4B on chest
-                  X-ray data using parameter-efficient training techniques.
-              </p>
-
-              <ul>
-                  <li>Developed a QLoRA-based fine-tuning pipeline for Google's MedGemma 4B using the NIH Chest X-ray dataset for automated radiological finding classification.</li>
-                  <li>Implemented multimodal preprocessing, diagnostic class filtering, balanced sampling, and image-text dataset preparation across 15 diagnostic categories.</li>
-                  <li>Applied 4-bit quantization and QLoRA adapters to fine-tune a 4.31-billion-parameter model, training approximately 11.9 million parameters (0.276% of the total).</li>
-                  <li>Developed memory-efficient training workflows using PyTorch, Hugging Face Transformers, and PEFT, enabling model fine-tuning on NVIDIA Tesla T4 GPUs with 16 GB VRAM.</li>
-                  <li>Configured custom batching, gradient accumulation, and mixed-precision training to accommodate GPU memory constraints.</li>
-                  <li>Built an end-to-end training and inference pipeline covering dataset preparation, model loading, fine-tuning, and evaluation.</li>
-                  <li>Compared baseline, prompt-engineered, and fine-tuned model approaches using Accuracy, Precision, Recall, and F1 Score as evaluation metrics.</li>
               </ul>
           </article>
         </div>
